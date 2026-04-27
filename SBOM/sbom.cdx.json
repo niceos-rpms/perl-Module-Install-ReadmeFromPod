@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Module-Install-ReadmeFromPod"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Install-ReadmeFromPod",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Install-ReadmeFromPod"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.30-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0729d974135751e57aeb17f7b6686ec4f00eb54f7676f346526c1d90282c4811"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3758f57657abeeaa577d54a67a47c17929a2f5a96a9d6c4d39490bebcbfb23c6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Install-ReadmeFromPod@0.30-1",
+      "type": "library",
+      "version": "0.30-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "79f6df5536619faffbda696bdd25ccad17c469bf32e51cd3e613366d49400169"
+        }
+      ],
+      "name": "Module-Install-ReadmeFromPod-0.30.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-ReadmeFromPod-0.30.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Install-ReadmeFromPod-0.30.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "491db8ea74bb0adac1e00e8013b3fc21069adaccffda1a94b160bfdc318d32f1"
+        }
+      ],
+      "name": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "587fd30f8e9bfda0669f6121b901821d74dd6beee10f430ec7537cb0f83cea95"
+        }
+      ],
+      "name": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ce647e57c6145bf873e1070f333825baf8b80411d397d74273888d5ff205b403"
+        }
+      ],
+      "name": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Module-Install-ReadmeFromPod"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Install-ReadmeFromPod",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Install-ReadmeFromPod"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.30-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0729d974135751e57aeb17f7b6686ec4f00eb54f7676f346526c1d90282c4811"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3758f57657abeeaa577d54a67a47c17929a2f5a96a9d6c4d39490bebcbfb23c6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Install-ReadmeFromPod@0.30-1",
+      "type": "library",
+      "version": "0.30-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "patches": 3,
+    "sources": 1,
+    "total": 4
+  },
+  "items": [
+    {
+      "dst_name": "Module-Install-ReadmeFromPod-0.30.tar.gz",
+      "gost12": "c6f1632b68298d4011adc58b88779b61974288dd97fe8a9e8f2d6a91649ba5df",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Module-Install-ReadmeFromPod-0.30.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-ReadmeFromPod-0.30.tar.gz",
+      "sha256": "79f6df5536619faffbda696bdd25ccad17c469bf32e51cd3e613366d49400169",
+      "size": 36611,
+      "token": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-ReadmeFromPod-0.30.tar.gz",
+      "wanted": "Module-Install-ReadmeFromPod-0.30.tar.gz"
+    },
+    {
+      "dst_name": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+      "gost12": "5e4b95d5fb92662ba9ebf3f4343d8c844f3239f867e3982175144dc822a372f2",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+      "sha256": "491db8ea74bb0adac1e00e8013b3fc21069adaccffda1a94b160bfdc318d32f1",
+      "size": 890,
+      "token": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+      "wanted": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch"
+    },
+    {
+      "dst_name": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+      "gost12": "9cc477d7c4d458960c740df609e5252815dcd1990692ad52f4932b6adbdf72ea",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+      "sha256": "587fd30f8e9bfda0669f6121b901821d74dd6beee10f430ec7537cb0f83cea95",
+      "size": 1326,
+      "token": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+      "wanted": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch"
+    },
+    {
+      "dst_name": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+      "gost12": "7bed512b67149d8277d4780607e014f6eb65ba120e71a393c546870891731d28",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+      "sha256": "ce647e57c6145bf873e1070f333825baf8b80411d397d74273888d5ff205b403",
+      "size": 1049,
+      "token": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+      "wanted": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Module-Install-ReadmeFromPod",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.30-1",
+    "name": "perl-Module-Install-ReadmeFromPod",
+    "release": "1",
+    "version": "0.30"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Module-Install-ReadmeFromPod.spec",
+    "gost12": "e60fefc2583f8086a17e5e780c59d1ae91dd5a8c85bddb3f93223cbbb6b37942",
+    "preprocessed_sha256": "26e7921f273ec7ca6c7acb3a7512e5218ebb4ae9887c1eb19e8fae70f5526b06",
+    "sha256": "0729d974135751e57aeb17f7b6686ec4f00eb54f7676f346526c1d90282c4811"
+  }
+}

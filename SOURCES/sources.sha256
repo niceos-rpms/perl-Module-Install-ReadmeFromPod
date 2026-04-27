@@ -1,0 +1,4 @@
+491db8ea74bb0adac1e00e8013b3fc21069adaccffda1a94b160bfdc318d32f1  Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch
+587fd30f8e9bfda0669f6121b901821d74dd6beee10f430ec7537cb0f83cea95  Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch
+ce647e57c6145bf873e1070f333825baf8b80411d397d74273888d5ff205b403  Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch
+79f6df5536619faffbda696bdd25ccad17c469bf32e51cd3e613366d49400169  Module-Install-ReadmeFromPod-0.30.tar.gz

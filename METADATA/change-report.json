@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-Module-Install-ReadmeFromPod",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.30-1",
+        "old": "0.30-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-Module-Install-ReadmeFromPod",
+        "old": "perl-Module-Install-ReadmeFromPod"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.30",
+        "old": "0.30"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+        "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+        "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+        "Module-Install-ReadmeFromPod-0.30.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "0729d974135751e57aeb17f7b6686ec4f00eb54f7676f346526c1d90282c4811",
+      "exists_in_core": true,
+      "new_sha256": "0729d974135751e57aeb17f7b6686ec4f00eb54f7676f346526c1d90282c4811",
+      "old_lock_sha256": "0729d974135751e57aeb17f7b6686ec4f00eb54f7676f346526c1d90282c4811"
+    },
+    "spec_file": "perl-Module-Install-ReadmeFromPod.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-Module-Install-ReadmeFromPod",
+  "run_id": "20260427T175349Z"
+}

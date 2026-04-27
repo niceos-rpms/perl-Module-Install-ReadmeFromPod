@@ -1,0 +1,156 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-module-install-readmefrompod:perl-module-install-readmefrompod:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Capture::Tiny) >= 0.05",
+      "perl(Config)",
+      "perl(IO::All)",
+      "perl(Module::Install::AuthorRequires) >= 0.02",
+      "perl(Module::Install::AutoLicense)",
+      "perl(Module::Install::Base) >= 1",
+      "perl(Module::Install::GithubMeta)",
+      "perl(Module::Install::Metadata)",
+      "perl(Pod::Html)",
+      "perl(Pod::Man)",
+      "perl(Pod::Markdown) >= 2",
+      "perl(Pod::Text) >= 3.13",
+      "perl(base)",
+      "perl(inc::Module::Install)"
+    ],
+    "Requires": [
+      "perl(Capture::Tiny) >= 0.05",
+      "perl(IO::All)",
+      "perl(Module::Install::Base) >= 1",
+      "perl(Pod::Html)",
+      "perl(Pod::Man)",
+      "perl(Pod::Markdown) >= 2",
+      "perl(Pod::Text) >= 3.13"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Module-Install-ReadmeFromPod@0.30-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3758f57657abeeaa577d54a67a47c17929a2f5a96a9d6c4d39490bebcbfb23c6",
+  "metadata_format": 2,
+  "package_dir": "perl-Module-Install-ReadmeFromPod",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Module-Install-ReadmeFromPod.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Module-Install-ReadmeFromPod-0.30.tar.gz",
+        "gost12": "c6f1632b68298d4011adc58b88779b61974288dd97fe8a9e8f2d6a91649ba5df",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Module-Install-ReadmeFromPod-0.30.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-ReadmeFromPod-0.30.tar.gz",
+        "sha256": "79f6df5536619faffbda696bdd25ccad17c469bf32e51cd3e613366d49400169",
+        "size": 36611,
+        "token": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/Module-Install-ReadmeFromPod-0.30.tar.gz",
+        "wanted": "Module-Install-ReadmeFromPod-0.30.tar.gz"
+      },
+      {
+        "dst_name": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+        "gost12": "5e4b95d5fb92662ba9ebf3f4343d8c844f3239f867e3982175144dc822a372f2",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+        "sha256": "491db8ea74bb0adac1e00e8013b3fc21069adaccffda1a94b160bfdc318d32f1",
+        "size": 890,
+        "token": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch",
+        "wanted": "Module-Install-ReadmeFromPod-0.26-Regenerate-README-in-UTF-8.patch"
+      },
+      {
+        "dst_name": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+        "gost12": "9cc477d7c4d458960c740df609e5252815dcd1990692ad52f4932b6adbdf72ea",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+        "sha256": "587fd30f8e9bfda0669f6121b901821d74dd6beee10f430ec7537cb0f83cea95",
+        "size": 1326,
+        "token": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch",
+        "wanted": "Module-Install-ReadmeFromPod-0.30-Do-not-test-PDF-file-for-new-lines.patch"
+      },
+      {
+        "dst_name": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+        "gost12": "7bed512b67149d8277d4780607e014f6eb65ba120e71a393c546870891731d28",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+        "sha256": "ce647e57c6145bf873e1070f333825baf8b80411d397d74273888d5ff205b403",
+        "size": 1049,
+        "token": "https://src.fedoraproject.org/rpms/perl-Module-Install-ReadmeFromPod/raw/rawhide/f/Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch",
+        "wanted": "Module-Install-ReadmeFromPod-0.30-Test-InDistDir.patch"
+      }
+    ],
+    "patches_total": 3,
+    "sources_total": 1,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.30-1",
+    "gost12": "e60fefc2583f8086a17e5e780c59d1ae91dd5a8c85bddb3f93223cbbb6b37942",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Module-Install-ReadmeFromPod",
+    "preprocessed_sha256": "26e7921f273ec7ca6c7acb3a7512e5218ebb4ae9887c1eb19e8fae70f5526b06",
+    "release": "1",
+    "sha256": "0729d974135751e57aeb17f7b6686ec4f00eb54f7676f346526c1d90282c4811",
+    "summary": "Module::Install extension to convert POD to a README",
+    "url": "https://metacpan.org/release/Module-Install-ReadmeFromPod",
+    "version": "0.30"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}
